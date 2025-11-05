@@ -1,14 +1,14 @@
 {
-  "name": "bolt",
-  "description": "An AI Agent",
+  "name": "cogboltdiy",
+  "description": "An AGI Agent",
   "private": true,
   "license": "MIT",
   "sideEffects": false,
   "type": "module",
   "version": "1.0.0",
   "author": {
-    "name": "bolt.diy team",
-    "email": "maintainers@bolt.diy"
+    "name": "cogboltdiy team",
+    "email": "maintainers@cogboltdiy"
   },
   "scripts": {
     "deploy": "npm run build && wrangler pages deploy",
